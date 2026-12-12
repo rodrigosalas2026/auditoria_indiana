@@ -127,7 +127,7 @@ print(df_qaqc)
 
 # Cálculo del RPD de los controles duplicados
 
-diferencia = abs(df_qaqc["Cu_ppm"]) - df_qaqc["Cu_ppm_merge"]
+diferencia = abs((df_qaqc["Cu_ppm"]) - df_qaqc["Cu_ppm_merge"])
 promedio = (df_qaqc["Cu_ppm"] + df_qaqc["Cu_ppm_merge"]) / 2
 df_qaqc["RPD_Cu_pct"] = ((diferencia / promedio) * 100).round(2) 
 
